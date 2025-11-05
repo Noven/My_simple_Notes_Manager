@@ -1,0 +1,5 @@
+/Users/alex/Programming/CLionProjects/Notes_Manager/cmake-build-debug/CMakeFiles/Notes_Manager.dir
+/Users/alex/Programming/CLionProjects/Notes_Manager/cmake-build-debug/CMakeFiles/edit_cache.dir
+/Users/alex/Programming/CLionProjects/Notes_Manager/cmake-build-debug/CMakeFiles/rebuild_cache.dir
+/Users/alex/Programming/CLionProjects/Notes_Manager/cmake-build-debug/CMakeFiles/Notes_Manager_autogen_timestamp_deps.dir
+/Users/alex/Programming/CLionProjects/Notes_Manager/cmake-build-debug/CMakeFiles/Notes_Manager_autogen.dir
